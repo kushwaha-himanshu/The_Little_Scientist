@@ -1,0 +1,1 @@
+{"name":"little-scientist","version":"1.0.0","private":true,"scripts":{"dev":"node scripts/dev.mjs","build":"next build"},"dependencies":{"@tailwindcss/postcss":"4.1.14","lucide-react":"0.468.0","next":"16.5.3","postcss":"8.5.6","react":"19.2.0","react-dom":"19.2.0","tailwindcss":"4.1.14"}}
